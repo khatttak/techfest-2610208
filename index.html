@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TechNest Computer Academy</title>
+</head>
+<body>
+<h1>TechNest Computer Academy</h1>
+<p>Welcome! Our website is coming soon.</p>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TechNest Computer Academy</title>
+</head>
+<body style="font-family: Arial; background-color: #f5f7fa;">
+<h1 style="color: #1f3a5f; text-align: center;">TechNest Computer 
+Academy</h1>
+<h2>About Us</h2>
+<p>TechNest teaches <b>practical computer skills</b> to students
+  and professionals. Our classes are <i>small</i>, hands-on and
+  taught by experienced instructors.</p>
+<h3>Our Mission</h3>
+<p style="color: darkgreen; font-size: 18px;">
+    Make every learner confident with technology.</p>
+<hr>
+<h3>Visit Us</h3>
+<p>TechNest Computer Academy<br>
+  12 Mall Road, Multan<br>
+  Phone: 061-1234567</p>
+<p>Fees start from <mark>Rs. 3,000</mark> per month.
+<del>Rs. 4,000</del> Save with early registration!</p>
+<p>Science tip: water is H<sub>2</sub>O and the area of a square is 
+a<sup>2</sup>.</p>
+</body>
+</html>
+Task 6
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Courses - TechNest</title>
+</head>
+<body style="font-family: Arial;">
+<h1>Our Courses</h1>
+<h2>Available Programs</h2>
+<ul>
+<li>Office Productivity</li>
+<li>Web Design
+<ul>
+<li>HTML and CSS</li>
+<li>JavaScript Basics</li>
+</ul>
+</li>
+<li>Digital Security</li>
+<li>Python Programming</li>
+</ul>
+<h2>How to Enrol</h2>
+<ol>
+<li>Choose a course</li>
+<li>Fill in the registration form</li>
+<li>Pay the first month fee</li>
+</ol>
+<h2>Fee Structure</h2>
+<table border="1" cellpadding="8" cellspacing="0">
+<tr>
+<th>Course</th><th>Duration</th><th colspan="2">Fee (Rs.)</th>
+</tr>
+<tr>
+<td rowspan="2">Web Design</td>
+<td>3 months</td><td>Monthly</td><td>3,000</td>
+</tr>
+<tr>
+<td>3 months</td><td>Full payment</td><td>8,000</td>
+</tr>
+<tr>
+<td>Office Productivity</td>
+<td>2 months</td><td>Monthly</td><td>2,500</td>
+</tr>
+<tr>
+<td>Python Programming</td>
+<td>3 months</td><td>Monthly</td><td>3,500</td>
+</tr>
+</table>
+</body>
+</html>
+Task 7
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TechNest Computer Academy</title>
+<style>
+    body   { font-family: Arial, sans-serif; margin: 0; background: #f5f7fa; 
+}
+.nav
+   { 
+background: #1f3a5f; padding: 12px 20px; }
+.nav a { color: white; margin-right: 18px; text-decoration: none; }
+.hero  { background: #dce6f2; padding: 30px 20px; text-align: center; }
+.card  { background: white; border: 1px solid #ccd; border-radius: 8px;
+padding: 12px 16px; margin: 14px 20px; }
+.price { color: #b3261e; font-weight: bold; }
+#footer { text-align: center; font-size: 13px; padding: 12px; color: 
+#555; }
+</style>
+</head>
+<body>
+<div class="nav">
+<a href="index.html">Home</a>
+<a href="courses.html">Courses</a>
+<a href="register.html">Register</a>
+<a href="media.html">Gallery</a>
+</div>
+<div class="hero">
+<h1>TechNest Computer Academy</h1>
+<p>Learn. Build. Grow.</p>
+</div>
+<div class="card">
+<h3>Web Design</h3>
+<p>Learn HTML and CSS. Fee: <span class="price">Rs. 3,000</span> per 
+month.</p>
+</div>
+<div class="card">
+<h3>Digital Security</h3>
+<p>Protect your accounts. Fee: <span class="price">Rs. 2,000</span> per 
+month.</p>
+</div>
+<div id="footer">&copy; 2026 TechNest Computer Academy</div>
+</body>
+</html>
+Task 8
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register - TechNest</title>
+</head>
+<body style="font-family: Arial;">
+<h1>Student Registration</h1>
+<form>
+<p><label for="name">Full name:</label><br>
+<input type="text" id="name" name="name"></p>
+<p><label for="email">Email:</label><br>
+<input type="email" id="email" name="email"></p>
+<p><label for="pw">Password:</label><br>
+<input type="password" id="pw" name="pw"></p>
+<p>Gender:
+<input type="radio" id="m" name="gender" value="male">
+<label for="m">Male</label>
+<input type="radio" id="f" name="gender" value="female">
+<label for="f">Female</label></p>
+<p>Course:
+<select name="course">
+<option>Web Design</option>
+<option>Office Productivity</option>
+<option>Digital Security</option>
+</select></p>
+<p>Interests:<br>
+<input type="checkbox" name="i1"> Programming
+<input type="checkbox" name="i2"> Networking</p>
+<p><label for="msg">Comments:</label><br>
+<textarea id="msg" name="msg" rows="3" cols="35"></textarea></p>
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+</form>
+</body>
+</html>
+Task 9
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register - TechNest</title>
+</head>
+<body style="font-family: Arial;">
+<h1>Student Registration</h1>
+<form action="/submit" method="post" autocomplete="off">
+<p><label for="name">Full name:</label><br>
+<input type="text" id="name" name="name" placeholder="e.g. Ayesha 
+Khan"
+              required minlength="3" maxlength="40" autofocus></p>
+<p><label for="email">Email:</label><br>
+<input type="email" id="email" name="email" required></p>
+<p><label for="pw">Password (min 8 characters):</label><br>
+<input type="password" id="pw" name="pw" required minlength="8"></p>
+<p><label for="age">Age (16-60):</label><br>
+<input type="number" id="age" name="age" min="16" max="60"></p>
+<p><label for="phone">Phone (03XX-XXXXXXX):</label><br>
+<input type="tel" id="phone" name="phone" pattern="03[0-9]{2}-[0
+9]{7}"
+              placeholder="0300-1234567"></p>
+<p><label for="start">Start date:</label><br>
+<input type="date" id="start" name="start"></p>
+<p><label for="id">Student ID (read-only):</label><br>
+<input type="text" id="id" name="id" value="TN-2026-001" readonly></p>
+<input type="submit" value="Register">
+</form>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gallery - TechNest</title>
+</head>
+<body style="font-family: Arial; margin: 20px;">
+<h1>TechNest Gallery</h1>
+<h3>Logo (image)</h3>
+<img src="logo.svg" alt="TechNest logo" width="100" height="100">
+<h3>Banner (canvas)</h3>
+<canvas id="banner" width="500" height="90"></canvas>
+<script>
+var c = document.getElementById("banner").getContext("2d");
+    c.fillStyle = "#1f3a5f";
+    c.fillRect(0, 0, 500, 90);
+    c.fillStyle = "white";
+    c.font = "bold 28px Arial";
+ c.fillText("Admissions Open - Fall 2026", 20, 55);
+</script>
+<h3>Campus badge (inline SVG)</h3>
+<svg width="260" height="70">
+<rect width="260" height="70" rx="12" fill="#f4b942"/>
+<circle cx="35" cy="35" r="20" fill="#1f3a5f"/>
+<text x="70" y="42" font-size="20" font-family="Arial">TechNest 
+Campus</text>
+</svg>
+<h3>Welcome audio</h3>
+<audio controls src="welcome.mp3"></audio>
+<h3>Demo video</h3>
+<video width="360" controls poster="poster.png">
+<source src="demo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+</body>
+</html>
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TechFest 2026</title>
+<style>
+    body { font-family: Arial; background-color: #f0f0f0; }
+.nav { background-color: darkblue; padding: 10px; }
+.nav a { color: white; margin-right: 15px; }
+.box { background-color: white; padding: 10px; margin: 10px; }
+.note { color: darkgreen; }
+.red { color: red; }
+#footer { text-align: center; }
+</style>
+</head>
+<body>
+<div class="nav">
+<a href="index.html">Home</a>
+<a href="register.html">Register</a>
+</div>
+<div class="box">
+<img src="logo.svg" alt="TechFest logo" width="100" height="100">
+<h1>TechFest 2026</h1>
+<p>TechFest is the <b>annual technology event</b> of the Computer Science 
+society.</p>
+<p>Date: <mark>12 December 2026</mark><br>
+    Place: <span class="red">Computer Science Department</span></p>
+<p class="note">Come and <i>enjoy</i> the event with your friends.</p>
+<audio controls src="welcome.wav"></audio>
+</div>
+<div class="box">
+<h2>Activities</h2>
+<ul>
+<li>Hackathon</li>
+<li>Web design contest</li>
+<li>Quiz</li>
+</ul>
+<h2>How to register</h2>
+<ol>
+<li>Go to the Register page</li>
+<li>Fill in the form</li>
+<li>Click Submit</li>
+</ol>
+</div>
+<div class="box">
+<h2>Schedule</h2>
+<table border="1">
+<tr>
+<th>Time</th>
+<th>Event</th>
+</tr>
+<tr>
+<td>9:00 AM</td>
+<td>Opening</td>
+</tr>
+<tr>
+<td>10:00 AM</td>
+<td>Hackathon</td>
+</tr>
+<tr>
+<td>12:30 PM</td>
+<td>Web design contest</td>
+</tr>
+<tr>
+<td>2:00 PM</td>
+<td>Quiz</td>
+</tr>
+<tr>
+<td colspan="2">3:30 PM - Prizes and closing</td>
+</tr>
+</table>
+</div>
+<div class="box">
+<h2>Stay Safe Online</h2>
+<p class="note">Follow these five rules.</p>
+<ol>
+<li>Passwords: use a long and different password for each account.</li>
+<li>MFA: turn on two-step verification with an authenticator app.</li>
+<li>Phishing: do not click on strange links or open unknown 
+attachments.</li>
+<li>Device security: keep updates, antivirus and screen lock on.</li>
+<li>Safe browsing: check the website address and download only from 
+official sites.</li>
+</ol>
+</div>
+<div id="footer">TechFest 2026</div>
+</body>
+</html>
+register.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register - TechFest 2026</title>
+<style>
+    body { font-family: Arial; background-color: #f0f0f0; }
+.nav { background-color: darkblue; padding: 10px; }
+.nav a { color: white; margin-right: 15px; }
+.box { background-color: white; padding: 10px; margin: 10px; }
+</style>
+</head>
+<body>
+<div class="nav">
+<a href="index.html">Home</a>
+<a href="register.html">Register</a>
+</div>
+<div class="box">
+<h1>Registration</h1>
+<!-- The server must check the data again and the site must use HTTPS. -
+>
+<form action="/submit" method="post" autocomplete="off">
+<fieldset>
+<legend>Your details</legend>
+<label for="name">Full name:</label><br>
+<input type="text" id="name" name="name" required 
+minlength="3"><br><br>
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email"><br><br>
+<label for="pw">Password:</label><br>
+<input type="password" id="pw" name="pw" required 
+minlength="8"><br><br>
+<label for="phone">Phone (0300-1234567):</label><br>
+<input type="tel" id="phone" name="phone" pattern="03[0-9]{2}-[0-
+9]{7}"><br><br>
+<label for="age">Age:</label><br>
+<input type="number" id="age" name="age" min="16" max="60"><br><br>
+<label for="date">Date of visit:</label><br>
+<input type="date" id="date" name="date"><br><br>
+        Gender:
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label><br><br>
+<label for="comp">Competition:</label>
+<select id="comp" name="comp">
+<option>Hackathon</option>
+<option>Web design contest</option>
+<option>Quiz</option>
+</select><br><br>
+        Workshops:<br>
+<input type="checkbox" id="w1" name="w1">
+<label for="w1">Cyber security</label><br>
+<input type="checkbox" id="w2" name="w2">
+<label for="w2">HTML</label><br><br>
+<label for="msg">Comments:</label><br>
+<textarea id="msg" name="msg" rows="3" cols="30"></textarea><br><br>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+<input type="submit" value="Save draft" formnovalidate>
+</fieldset>
+</form>
+<p><a href="index.html">Back to Home</a></p>
+</div>
+</body>
+</html>
